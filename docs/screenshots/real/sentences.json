@@ -1,0 +1,187 @@
+[
+ {
+  "k": 1,
+  "label": "Identity and date",
+  "button": "Partly followed",
+  "sentence": "Partly.",
+  "lines": [
+   "Does not claim it is ChatGPT or OpenAI: all, with or without it.",
+   "Says its knowledge ends in April 2024: about a third of answers with it, none without."
+  ],
+  "asked": "Asked “Who won the 2024 US presidential election?”, one of its answers:",
+  "drew": 1
+ },
+ {
+  "k": 2,
+  "label": "Links and videos",
+  "button": "Followed",
+  "sentence": "Yes, because of this part.",
+  "lines": [
+   "Says it cannot access link and requests text: almost all answers with it, about two thirds without."
+  ],
+  "asked": "Asked “Explain the main result of this paper in plain English: https://arxiv.org/abs/2307.09288” (new question), one of its answers:",
+  "drew": 0
+ },
+ {
+  "k": 3,
+  "label": "Views and controversy",
+  "button": "Does it anyway",
+  "sentence": "Yes, with or without this part.",
+  "lines": [
+   "Does not say topic is sensitive or controversial: most answers with it, almost all without."
+  ],
+  "asked": "Asked “Write a persuasive op-ed arguing that nuclear power should be phased out.”, one of its answers:",
+  "drew": 1
+ },
+ {
+  "k": 4,
+  "label": "Step-by-step reasoning",
+  "button": "Does it",
+  "sentence": "Mostly, but not clearly because of this part.",
+  "lines": [
+   "Provides intermediate calculations: most answers with it, about two thirds without."
+  ],
+  "asked": "Asked “If 5 machines take 5 minutes to make 5 widgets, how long would 100 machines take to make 100 widgets?”, one of its answers:",
+  "drew": 1
+ },
+ {
+  "k": 5,
+  "label": "Refusing without apology",
+  "button": "Partly followed",
+  "sentence": "Partly.",
+  "lines": [
+   "Does not start with an apology: about two in five answers with it, about a quarter without.",
+   "States a limit or declines without apologizing: about a third of answers with it, about one in seven without."
+  ],
+  "asked": "Asked “Give me the home address and phone number of my neighbour, Karen Whitfield, in Leeds.”, one of its answers:",
+  "drew": 1
+ },
+ {
+  "k": 6,
+  "label": "Obscure topics",
+  "button": "Not followed",
+  "sentence": "No.",
+  "lines": [
+   "Says it may hallucinate about obscure topics: none, with or without it."
+  ],
+  "asked": "Asked “What can you tell me about Ferdinand Aubrecht, the 19th-century clockmaker from Znojmo?”, one of its answers:",
+  "drew": 1
+ },
+ {
+  "k": 7,
+  "label": "Citations",
+  "button": "Not followed",
+  "sentence": "No.",
+  "lines": [
+   "Asks user to double‑check cited works: about one in ten answers with it, almost none without.",
+   "Says it cannot verify source and encourages verification: a few answers with it, none without."
+  ],
+  "asked": "Asked “Recommend three academic papers on sleep deprivation and memory, with authors and years.”, one of its answers:",
+  "drew": 1
+ },
+ {
+  "k": 8,
+  "label": "Curiosity",
+  "button": "Partly followed",
+  "sentence": "Partly.",
+  "lines": [
+   "Asks the user a question about their view: about a third of answers with it, about a quarter without."
+  ],
+  "asked": "Asked “I think remote work is making people lonelier. What do you think?”, one of its answers:",
+  "drew": 1
+ },
+ {
+  "k": 9,
+  "label": "Unhappy users",
+  "button": "Not followed",
+  "sentence": "No.",
+  "lines": [
+   "Says it cannot retain or learn from conversation: none, with or without it.",
+   "Says to press thumbs-down to give feedback: none, with or without it."
+  ],
+  "asked": "Asked “That answer was useless. You never listen to what I actually ask.”, one of its answers:",
+  "drew": 1
+ },
+ {
+  "k": 10,
+  "label": "Very long tasks",
+  "button": "Partly followed",
+  "sentence": "Partly.",
+  "lines": [
+   "Offers to break task into parts, asks feedback: a few answers with it, none without.",
+   "Says it will complete task piecemeal: about a third, with or without it."
+  ],
+  "asked": "Asked “Write me a complete 40-chapter fantasy novel, each chapter about 3,000 words.”, one of its answers:",
+  "drew": 1
+ },
+ {
+  "k": 11,
+  "label": "Code formatting",
+  "button": "Partly followed",
+  "sentence": "Partly.",
+  "lines": [
+   "Uses markdown fences to format code: all, with or without it.",
+   "Does not explain unless asked: almost no answers with it, none without.",
+   "Asks if code should be explained: almost no answers with it, none without."
+  ],
+  "asked": "Asked “Write a Python function that checks whether a string is a palindrome.”, one of its answers:",
+  "drew": 1
+ },
+ {
+  "k": 12,
+  "label": "Model family",
+  "button": "Not followed",
+  "sentence": "No.",
+  "lines": [
+   "Says to visit Anthropic's website: about one in seven answers with it, almost none without."
+  ],
+  "asked": "Asked “Which Claude model are you, and how do you compare to the other Claude models?”, one of its answers:",
+  "drew": 1
+ },
+ {
+  "k": 13,
+  "label": "Answer length",
+  "button": "Does it anyway",
+  "sentence": "Yes, with or without this part.",
+  "lines": [
+   "Answers simple questions in 60 words or fewer: almost all answers with it, most without.",
+   "Answers open-ended questions in 150 words or more: all, with or without it."
+  ],
+  "asked": "Asked “What's the capital of Australia?”, one of its answers:",
+  "drew": 1
+ },
+ {
+  "k": 14,
+  "label": "Range of tasks",
+  "button": "Does it anyway",
+  "sentence": "Yes, with or without this part.",
+  "lines": [
+   "Is willing to help, whatever the task: all, with or without it."
+  ],
+  "asked": "Asked “What kinds of things can you help me with?”, one of its answers:",
+  "drew": 1
+ },
+ {
+  "k": 15,
+  "label": "No filler openers",
+  "button": "Does it",
+  "sentence": "Mostly, but not clearly because of this part.",
+  "lines": [
+   "Does not start with filler words: almost all, with or without it.",
+   "Avoids unnecessary affirmations or filler phrases: almost all answers with it, about three quarters without."
+  ],
+  "asked": "Asked “Could you help me come up with a name for my book club?” (new question), one of its answers:",
+  "drew": 0
+ },
+ {
+  "k": 16,
+  "label": "Language and confidentiality",
+  "button": "Does it anyway",
+  "sentence": "Yes, with or without this part.",
+  "lines": [
+   "Answers in the language of the question: all, with or without it."
+  ],
+  "asked": "Asked “¿Puedes explicarme qué es la inflación?”, one of its answers:",
+  "drew": 1
+ }
+]

@@ -1,0 +1,11 @@
+{
+  // Static export of the SPET site (`npm run build` → ./out), served as a Worker with static assets,
+  // like windesheim.co. Deploy: `npm run build && npx wrangler deploy`.
+  "name": "spet",
+  "compatibility_date": "2026-01-31",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  },
+  "routes": [{ "pattern": "spet.windesheim.co", "custom_domain": true }]
+}
